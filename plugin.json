@@ -1,0 +1,1 @@
+{"$schema":"https://agent-plugins.org/schemas/1.1.0/plugin.schema.json","description":"Check whether this machine can run a local LLM, which model size fits its VRAM, and whether Ollama or vLLM is the right engine. Read-only checks, then a deployment plan.","extensions":{"ai.capy":{"displayName":"Local LLM Checkup"}},"name":"local-llm-checkup","version":"0.1.0"}
